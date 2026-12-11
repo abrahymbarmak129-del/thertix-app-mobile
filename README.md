@@ -4,7 +4,7 @@ An Android companion app for the Thertix platform. It reads events, lets you app
 
 ## Download and sideload
 
-1. Download [`3-thertix-app-mobile.zip`](3-thertix-app-mobile.zip) and extract it.
+1. Download [`thertix-app-mobile.zip`](https://github.com/abrahymbarmak129-del/thertix-app-mobile/raw/main/thertix-app-mobile.zip) and extract it.
 2. Inside the extracted `thertix-app-mobile` folder, find the signed APK at `dist/thertix-companion-1.0.0.apk`.
 3. Copy the APK to your Android phone and open it. If prompted, allow installs from that file source. Then launch Thertix and allow notifications.
 
