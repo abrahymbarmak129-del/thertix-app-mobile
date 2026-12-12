@@ -4,11 +4,19 @@ An Android companion app for the Thertix platform. It reads events, lets you app
 
 ## Download and sideload
 
-1. Download [`thertix-app-mobile.zip`](https://github.com/abrahymbarmak129-del/thertix-app-mobile/raw/main/thertix-app-mobile.zip) and extract it.
+1. Download [`thertix-app-mobile.zip`](https://github.com/abrahymbarmak129-del/thertix-app-mobile/releases/download/v1.0.1/thertix-app-mobile.zip) and extract it.
 2. Inside the extracted `thertix-app-mobile` folder, find the signed APK at `dist/thertix-companion-1.0.0.apk`.
 3. Copy the APK to your Android phone and open it. If prompted, allow installs from that file source. Then launch Thertix and allow notifications.
 
 The APK targets Android 6.0 (API 23) or newer. It is sideloaded, not from the Play Store.
+
+## No sign-in
+
+This build opens with no account, no password and no sign-in step. The app
+reads and updates the platform with the publishable (public client) key, and
+row level security decides what it may read and write. To require a sign-in
+again, set `"open_access": false` in the app settings, or change the default in
+`Config.java` and rebuild.
 
 ## Four tabs
 
